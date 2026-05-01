@@ -4,24 +4,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Napa Wellness Retreat — A Private Mountaintop Sanctuary on Mount Veeder</title>
-  <meta name="description" content="A private mountaintop wellness retreat set within a secluded redwood grove on Mount Veeder, Napa Valley. Inquiry-based booking for restorative stays, curated wellness experiences, and deep restoration.">
+  <meta name="description" content="A private mountaintop wellness retreat set within a secluded redwood grove on Mount Veeder, Napa Valley. Curated wellness immersions for body, mind, and spirit.">
   <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100;200;300;400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
   <style>
     /* ========================================
-       NAPA WELLNESS RETREAT — DESIGN SYSTEM
-       Colors: New palette from brand brief
-       Typography: Summit House system
-       Voice: Aman meets California modernism
+       NAPA WELLNESS RETREAT — V2 REDESIGN
+       Modeled after Aman Wellness
+       Three-pillar structure, editorial tone
+       Colors: Bone / Redwood / Forest / Charcoal
+       Typography: Josefin Sans / DM Sans
     ======================================== */
 
     :root {
-      /* Primary Palette */
       --bone:          #F5F3EF;
       --redwood:       #4A3A32;
       --forest:        #1F3A2E;
       --charcoal:      #1A1A1A;
-
-      /* Supporting */
       --bone-dark:     #E8E4DD;
       --redwood-light: #6B5A50;
       --forest-light:  #2D5440;
@@ -29,21 +27,12 @@
       --text-body:     #4A4238;
       --text-light:    #8A8078;
       --white:         #FFFFFF;
-
-      /* Typography */
       --font-display: 'Josefin Sans', sans-serif;
       --font-body:    'DM Sans', sans-serif;
     }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: var(--font-body);
@@ -54,8 +43,6 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* ---- TYPOGRAPHY ---- */
-
     h1, h2, h3, h4 {
       font-family: var(--font-display);
       text-transform: uppercase;
@@ -63,41 +50,12 @@
       font-weight: 200;
     }
 
-    h1 {
-      font-weight: 100;
-      font-size: 72px;
-      letter-spacing: 6px;
-      line-height: 1.1;
-    }
+    h1 { font-weight: 100; font-size: 72px; letter-spacing: 6px; line-height: 1.1; }
+    h2 { font-size: 42px; letter-spacing: 4px; line-height: 1.15; margin-bottom: 20px; }
+    h3 { font-weight: 300; font-size: 22px; letter-spacing: 2px; line-height: 1.3; margin-bottom: 12px; }
+    h4 { font-weight: 300; font-size: 14px; letter-spacing: 2px; line-height: 1.4; color: var(--redwood); }
 
-    h2 {
-      font-size: 42px;
-      letter-spacing: 4px;
-      line-height: 1.15;
-      margin-bottom: 20px;
-    }
-
-    h3 {
-      font-weight: 300;
-      font-size: 22px;
-      letter-spacing: 2px;
-      line-height: 1.3;
-      margin-bottom: 12px;
-    }
-
-    h4 {
-      font-weight: 300;
-      font-size: 14px;
-      letter-spacing: 2px;
-      line-height: 1.4;
-      color: var(--redwood);
-    }
-
-    p {
-      max-width: 640px;
-      margin-bottom: 20px;
-      line-height: 1.75;
-    }
+    p { max-width: 640px; margin-bottom: 20px; line-height: 1.75; }
 
     .subheadline {
       font-family: var(--font-body);
@@ -112,319 +70,274 @@
     /* ---- NAV ---- */
 
     nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 100;
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
       background: rgba(245, 243, 239, 0.95);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--bone-dark);
-      padding: 0 40px;
-      height: 70px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+      padding: 0 40px; height: 70px;
+      display: flex; align-items: center; justify-content: space-between;
     }
 
     .nav-brand {
-      font-family: var(--font-display);
-      font-weight: 200;
-      font-size: 14px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: var(--charcoal);
+      display: flex; align-items: center; gap: 14px;
       text-decoration: none;
     }
 
-    .nav-links {
-      display: flex;
-      gap: 28px;
-      list-style: none;
+    .nav-brand svg { height: 28px; width: auto; }
+
+    .nav-brand-text {
+      font-family: var(--font-display);
+      font-weight: 200; font-size: 14px;
+      letter-spacing: 3px; text-transform: uppercase;
+      color: var(--charcoal);
     }
+
+    .nav-links { display: flex; gap: 28px; list-style: none; }
 
     .nav-links a {
       font-family: var(--font-display);
-      font-weight: 400;
-      font-size: 11px;
-      letter-spacing: 1.8px;
-      text-transform: uppercase;
-      color: var(--redwood-light);
-      text-decoration: none;
+      font-weight: 400; font-size: 11px;
+      letter-spacing: 1.8px; text-transform: uppercase;
+      color: var(--redwood-light); text-decoration: none;
       transition: color 0.3s ease;
     }
 
-    .nav-links a:hover {
-      color: var(--charcoal);
-    }
+    .nav-links a:hover { color: var(--charcoal); }
 
-    /* Mobile nav toggle */
     .nav-toggle {
-      display: none;
-      background: none;
-      border: none;
-      cursor: pointer;
-      padding: 8px;
+      display: none; background: none; border: none; cursor: pointer; padding: 8px;
     }
 
     .nav-toggle span {
-      display: block;
-      width: 22px;
-      height: 1.5px;
-      background: var(--charcoal);
-      margin: 5px 0;
-      transition: 0.3s;
+      display: block; width: 22px; height: 1.5px;
+      background: var(--charcoal); margin: 5px 0; transition: 0.3s;
     }
 
     /* ---- BUTTONS ---- */
 
     .btn-primary {
       display: inline-block;
-      background: var(--charcoal);
-      color: var(--bone);
+      background: var(--charcoal); color: var(--bone);
       font-family: var(--font-display);
-      font-size: 11px;
-      font-weight: 400;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      padding: 16px 36px;
-      border: none;
-      cursor: pointer;
-      text-decoration: none;
-      transition: all 0.3s ease;
+      font-size: 11px; font-weight: 400;
+      letter-spacing: 2.5px; text-transform: uppercase;
+      padding: 16px 36px; border: none; cursor: pointer;
+      text-decoration: none; transition: all 0.3s ease;
     }
 
-    .btn-primary:hover {
-      background: var(--redwood);
-      color: var(--bone);
-    }
+    .btn-primary:hover { background: var(--redwood); color: var(--bone); }
 
     .btn-secondary {
       display: inline-block;
-      background: transparent;
-      color: var(--charcoal);
+      background: transparent; color: var(--charcoal);
       font-family: var(--font-display);
-      font-size: 11px;
-      font-weight: 400;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      padding: 14px 32px;
-      border: 1.5px solid var(--charcoal);
-      cursor: pointer;
-      text-decoration: none;
-      transition: all 0.3s ease;
+      font-size: 11px; font-weight: 400;
+      letter-spacing: 2.5px; text-transform: uppercase;
+      padding: 14px 32px; border: 1.5px solid var(--charcoal);
+      cursor: pointer; text-decoration: none; transition: all 0.3s ease;
     }
 
-    .btn-secondary:hover {
-      background: var(--charcoal);
-      color: var(--bone);
-    }
+    .btn-secondary:hover { background: var(--charcoal); color: var(--bone); }
 
     .btn-ghost {
       display: inline-block;
       font-family: var(--font-display);
-      font-size: 11px;
-      font-weight: 400;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--redwood);
-      text-decoration: none;
+      font-size: 11px; font-weight: 400;
+      letter-spacing: 2px; text-transform: uppercase;
+      color: var(--redwood); text-decoration: none;
       border-bottom: 1px solid var(--redwood);
-      padding-bottom: 2px;
-      transition: color 0.3s ease;
+      padding-bottom: 2px; transition: color 0.3s ease;
     }
 
-    .btn-ghost:hover {
-      color: var(--charcoal);
-      border-color: var(--charcoal);
-    }
+    .btn-ghost:hover { color: var(--charcoal); border-color: var(--charcoal); }
 
     /* ---- LAYOUT ---- */
 
-    section {
-      padding: 100px 40px;
-    }
+    section { padding: 100px 40px; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .centered { text-align: center; display: flex; flex-direction: column; align-items: center; }
 
-    .section-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    .centered {
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .divider {
-      width: 50px;
-      height: 1.5px;
-      background: var(--warm-gold);
-      margin: 32px 0;
-    }
-
-    .divider-centered {
-      width: 50px;
-      height: 1.5px;
-      background: var(--warm-gold);
-      margin: 32px auto;
-    }
+    .divider { width: 50px; height: 1.5px; background: var(--warm-gold); margin: 32px 0; }
+    .divider-centered { width: 50px; height: 1.5px; background: var(--warm-gold); margin: 32px auto; }
 
     /* ---- HERO ---- */
 
     .hero {
       min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
       text-align: center;
-      background: var(--forest);
-      color: var(--bone);
+      background: var(--forest); color: var(--bone);
       padding: 120px 40px 100px;
       position: relative;
+      background-image: url('Photos/organized/exterior-twilight-aframe-glowing-01.jpg');
+      background-size: cover; background-position: center;
     }
 
     .hero::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
+      content: ''; position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
       background: linear-gradient(180deg, rgba(31,58,46,0.3) 0%, rgba(31,58,46,0.7) 100%);
     }
 
-    /* HERO BACKGROUND — Use: exterior-twilight-aframe-glowing-01.jpg */
-    .hero {
-      background-image: url('Photos/organized/exterior-twilight-aframe-glowing-01.jpg');
-      background-size: cover;
-      background-position: center;
+    .hero * { position: relative; z-index: 1; }
+    .hero h1 { color: var(--bone); margin-bottom: 24px; }
+    .hero .subheadline { color: rgba(245, 243, 239, 0.8); margin-bottom: 48px; font-size: 17px; }
+    .hero .btn-primary { background: var(--bone); color: var(--forest); }
+    .hero .btn-primary:hover { background: var(--warm-gold); color: var(--charcoal); }
+
+    /* ---- DARK SECTIONS ---- */
+
+    .section-dark { background: var(--forest); color: var(--bone); }
+    .section-dark h2, .section-dark h3, .section-dark h4 { color: var(--bone); }
+    .section-dark p { color: rgba(245, 243, 239, 0.85); }
+    .section-dark .divider, .section-dark .divider-centered { background: var(--warm-gold); }
+
+    .section-redwood { background: var(--redwood); color: var(--bone); }
+    .section-redwood h2, .section-redwood h3 { color: var(--bone); }
+    .section-redwood p { color: rgba(245, 243, 239, 0.85); }
+
+    /* ---- PILLARS ---- */
+
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 48px;
+      margin-top: 60px;
     }
 
-    .hero * {
-      position: relative;
-      z-index: 1;
+    .pillar {
+      text-align: center;
+      padding: 0 12px;
     }
 
-    .hero h1 {
-      color: var(--bone);
-      margin-bottom: 24px;
+    .pillar-icon {
+      width: 48px; height: 48px;
+      margin: 0 auto 24px;
+      opacity: 0.7;
     }
 
-    .hero .subheadline {
-      color: rgba(245, 243, 239, 0.8);
-      margin-bottom: 48px;
-      font-size: 17px;
-    }
-
-    .hero .btn-primary {
-      background: var(--bone);
+    .pillar h3 {
       color: var(--forest);
+      margin-bottom: 16px;
+      font-size: 20px;
     }
 
-    .hero .btn-primary:hover {
-      background: var(--warm-gold);
-      color: var(--charcoal);
+    .pillar p {
+      font-size: 15px;
+      color: var(--text-body);
+      margin: 0 auto;
+      max-width: 320px;
+      line-height: 1.7;
     }
 
-    /* ---- CARDS ---- */
+    /* ---- SPOTLIGHT EXPERIENCES ---- */
 
-    .card-grid {
+    .spotlight {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      margin-bottom: 2px;
+      min-height: 480px;
+    }
+
+    .spotlight-reverse { direction: rtl; }
+    .spotlight-reverse > * { direction: ltr; }
+
+    .spotlight-image {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      min-height: 480px;
+    }
+
+    .spotlight-text {
+      display: flex; flex-direction: column;
+      justify-content: center;
+      padding: 60px 64px;
+    }
+
+    .spotlight-text h4 {
+      margin-bottom: 8px;
+      font-size: 12px;
+      letter-spacing: 2.5px;
+    }
+
+    .spotlight-text h3 {
+      font-size: 26px;
+      letter-spacing: 2px;
+      margin-bottom: 16px;
+    }
+
+    .spotlight-text p {
+      font-size: 15px;
+      line-height: 1.8;
+      max-width: 440px;
+    }
+
+    .spotlight-dark {
+      background: var(--forest);
+    }
+
+    .spotlight-dark h3, .spotlight-dark h4 { color: var(--bone); }
+    .spotlight-dark p { color: rgba(245,243,239,0.8); }
+    .spotlight-dark .divider { background: var(--warm-gold); }
+    .spotlight-dark .btn-ghost { color: var(--warm-gold); border-color: var(--warm-gold); }
+    .spotlight-dark .btn-ghost:hover { color: var(--bone); border-color: var(--bone); }
+
+    .spotlight-bone { background: var(--bone); }
+    .spotlight-redwood { background: var(--redwood); }
+    .spotlight-redwood h3, .spotlight-redwood h4 { color: var(--bone); }
+    .spotlight-redwood p { color: rgba(245,243,239,0.8); }
+    .spotlight-redwood .divider { background: var(--warm-gold); }
+    .spotlight-redwood .btn-ghost { color: var(--warm-gold); border-color: var(--warm-gold); }
+    .spotlight-redwood .btn-ghost:hover { color: var(--bone); border-color: var(--bone); }
+
+    /* ---- RETREAT PACKAGES ---- */
+
+    .retreat-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 32px;
       margin-top: 48px;
     }
 
-    .card {
+    .retreat-card {
       background: var(--white);
-      padding: 40px 32px;
       border: 1px solid var(--bone-dark);
       transition: border-color 0.3s ease;
+      overflow: hidden;
     }
 
-    .card:hover {
-      border-color: var(--redwood-light);
+    .retreat-card:hover { border-color: var(--redwood-light); }
+
+    .retreat-card-image {
+      width: 100%;
+      aspect-ratio: 16/10;
+      object-fit: cover;
     }
 
-    .card h3 {
-      color: var(--forest);
+    .retreat-card-body {
+      padding: 32px 28px;
+    }
+
+    .retreat-card-body h4 {
+      margin-bottom: 6px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--warm-gold);
+    }
+
+    .retreat-card-body h3 {
+      font-size: 20px;
       margin-bottom: 16px;
     }
 
-    .card p {
-      font-size: 15px;
-      color: var(--text-body);
+    .retreat-card-body p {
+      font-size: 14px;
+      line-height: 1.75;
       margin-bottom: 24px;
-    }
-
-    /* ---- DARK SECTIONS ---- */
-
-    .section-dark {
-      background: var(--forest);
-      color: var(--bone);
-    }
-
-    .section-dark h2,
-    .section-dark h3,
-    .section-dark h4 {
-      color: var(--bone);
-    }
-
-    .section-dark p {
-      color: rgba(245, 243, 239, 0.85);
-    }
-
-    .section-dark .divider,
-    .section-dark .divider-centered {
-      background: var(--warm-gold);
-    }
-
-    .section-redwood {
-      background: var(--redwood);
-      color: var(--bone);
-    }
-
-    .section-redwood h2,
-    .section-redwood h3 {
-      color: var(--bone);
-    }
-
-    .section-redwood p {
-      color: rgba(245, 243, 239, 0.85);
-    }
-
-    /* ---- SPLIT LAYOUT ---- */
-
-    .split {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 60px;
-      align-items: center;
-    }
-
-    .split-text h3 {
-      margin-top: 8px;
-    }
-
-    .image-placeholder {
-      background: var(--bone-dark);
-      aspect-ratio: 4/3;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: var(--font-display);
-      font-size: 11px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--text-light);
-    }
-
-    .image-placeholder-tall {
-      aspect-ratio: 3/4;
+      max-width: none;
     }
 
     /* ---- DAILY FLOW ---- */
@@ -437,95 +350,73 @@
       border-bottom: 1px solid rgba(245, 243, 239, 0.15);
     }
 
-    .flow-item:last-child {
-      border-bottom: none;
-    }
+    .flow-item:last-child { border-bottom: none; }
 
     .flow-label {
       font-family: var(--font-display);
-      font-weight: 300;
-      font-size: 13px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--warm-gold);
-      padding-top: 4px;
+      font-weight: 300; font-size: 13px;
+      letter-spacing: 2px; text-transform: uppercase;
+      color: var(--warm-gold); padding-top: 4px;
     }
 
-    .flow-description p {
-      margin-bottom: 0;
+    .flow-description p { margin-bottom: 0; }
+
+    /* ---- SPLIT LAYOUT ---- */
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
     }
 
-    /* ---- WELLNESS MENU ---- */
+    .split-text h3 { margin-top: 8px; }
 
-    .menu-category {
-      margin-bottom: 48px;
+    /* ---- GALLERY ---- */
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
     }
 
-    .menu-category h3 {
-      color: var(--forest);
-      margin-bottom: 16px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--bone-dark);
-    }
-
-    .menu-items {
-      columns: 2;
-      column-gap: 40px;
-      font-size: 15px;
-      line-height: 2;
-      color: var(--text-body);
+    .gallery-grid img {
+      aspect-ratio: 1/1;
+      object-fit: cover;
+      width: 100%;
     }
 
     /* ---- FORM ---- */
 
-    .inquiry-form {
-      max-width: 560px;
-      margin: 0 auto;
-    }
-
-    .form-group {
-      margin-bottom: 24px;
-    }
+    .inquiry-form { max-width: 560px; margin: 0 auto; }
+    .form-group { margin-bottom: 24px; }
 
     .form-group label {
       display: block;
       font-family: var(--font-display);
-      font-size: 11px;
-      letter-spacing: 1.5px;
+      font-size: 11px; letter-spacing: 1.5px;
       text-transform: uppercase;
-      color: var(--redwood);
-      margin-bottom: 8px;
+      color: var(--redwood); margin-bottom: 8px;
     }
 
     .form-group input,
     .form-group textarea,
     .form-group select {
-      width: 100%;
-      padding: 14px 16px;
-      font-family: var(--font-body);
-      font-size: 15px;
+      width: 100%; padding: 14px 16px;
+      font-family: var(--font-body); font-size: 15px;
       color: var(--charcoal);
       background: var(--white);
       border: 1px solid var(--bone-dark);
-      outline: none;
-      transition: border-color 0.3s ease;
+      outline: none; transition: border-color 0.3s ease;
     }
 
     .form-group input:focus,
     .form-group textarea:focus,
-    .form-group select:focus {
-      border-color: var(--redwood);
-    }
+    .form-group select:focus { border-color: var(--redwood); }
 
-    .form-group textarea {
-      min-height: 140px;
-      resize: vertical;
-    }
-
+    .form-group textarea { min-height: 140px; resize: vertical; }
     .form-group input::placeholder,
-    .form-group textarea::placeholder {
-      color: var(--text-light);
-    }
+    .form-group textarea::placeholder { color: var(--text-light); }
 
     /* ---- FOOTER ---- */
 
@@ -536,59 +427,32 @@
     }
 
     .footer-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 40px;
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px;
     }
 
     .footer-brand {
       font-family: var(--font-display);
-      font-weight: 200;
-      font-size: 13px;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      color: var(--bone);
-      margin-bottom: 16px;
+      font-weight: 200; font-size: 13px;
+      letter-spacing: 2.5px; text-transform: uppercase;
+      color: var(--bone); margin-bottom: 16px;
     }
 
-    footer p {
-      font-size: 14px;
-      line-height: 1.7;
-      color: rgba(245, 243, 239, 0.5);
-      max-width: none;
-    }
-
-    footer h4 {
-      color: rgba(245, 243, 239, 0.7);
-      margin-bottom: 16px;
-    }
-
-    footer a {
-      color: rgba(245, 243, 239, 0.6);
-      text-decoration: none;
-      transition: color 0.3s ease;
-    }
-
-    footer a:hover {
-      color: var(--warm-gold);
-    }
-
-    .footer-links {
-      list-style: none;
-      font-size: 14px;
-      line-height: 2.2;
-    }
+    footer p { font-size: 14px; line-height: 1.7; color: rgba(245,243,239,0.5); max-width: none; }
+    footer h4 { color: rgba(245,243,239,0.7); margin-bottom: 16px; }
+    footer a { color: rgba(245,243,239,0.6); text-decoration: none; transition: color 0.3s ease; }
+    footer a:hover { color: var(--warm-gold); }
+    .footer-links { list-style: none; font-size: 14px; line-height: 2.2; }
 
     .footer-bottom {
-      max-width: 1100px;
-      margin: 40px auto 0;
+      max-width: 1100px; margin: 40px auto 0;
       padding-top: 24px;
-      border-top: 1px solid rgba(245, 243, 239, 0.1);
-      font-size: 12px;
-      color: rgba(245, 243, 239, 0.3);
+      border-top: 1px solid rgba(245,243,239,0.1);
+      font-size: 12px; color: rgba(245,243,239,0.3);
     }
+
+    .footer-logo svg { height: 22px; width: auto; margin-bottom: 16px; }
+    .footer-logo svg polygon, .footer-logo svg circle, .footer-logo svg path { fill: var(--bone); }
 
     /* ---- RESPONSIVE ---- */
 
@@ -597,16 +461,18 @@
       h2 { font-size: 30px; letter-spacing: 3px; }
       section { padding: 70px 24px; }
       .hero { padding: 100px 24px 80px; }
-
-      .card-grid { grid-template-columns: 1fr; gap: 20px; }
+      .pillar-grid { grid-template-columns: 1fr; gap: 40px; }
+      .spotlight { grid-template-columns: 1fr; min-height: auto; }
+      .spotlight-image { min-height: 300px; }
+      .spotlight-text { padding: 40px 24px; }
+      .spotlight-reverse { direction: ltr; }
+      .retreat-grid { grid-template-columns: 1fr; gap: 20px; }
       .split { grid-template-columns: 1fr; gap: 40px; }
-      .menu-items { columns: 1; }
       .flow-item { grid-template-columns: 1fr; gap: 8px; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
       .footer-inner { grid-template-columns: 1fr; gap: 32px; }
-
       .nav-links { display: none; }
       .nav-toggle { display: block; }
-
       nav { padding: 0 24px; }
     }
   </style>
@@ -615,13 +481,27 @@
 
   <!-- ======== NAVIGATION ======== -->
   <nav>
-    <a href="#hero" class="nav-brand">Napa Wellness Retreat</a>
+    <a href="#hero" class="nav-brand">
+      <!-- Summit House Logo -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 346 96" height="28">
+        <polygon points="70.5,4 73.5,4 38,92 33,92" fill="#1a1a1a"/>
+        <polygon points="70.5,4 73.5,4 111,92 106,92" fill="#1a1a1a"/>
+        <circle cx="72.0" cy="86.0" r="3.8" fill="#1a1a1a"/>
+        <g transform="translate(138.0,68.0) scale(0.040000,-0.040000)"><path d="M113 710H511V663H162V370H471V324H162V0H113Z" fill="#1a1a1a"/></g>
+        <g transform="translate(173.1,68.0) scale(0.040000,-0.040000)"><path d="M275 710Q315 710 354.5 698.5Q394 687 426.5 662.5Q459 638 479.0 600.0Q499 562 499 509Q499 469 487.0 431.5Q475 394 448.0 364.0Q421 334 378.0 316.0Q335 298 272 298H162V0H113V710ZM269 345Q322 345 357.0 360.0Q392 375 412.0 399.0Q432 423 440.5 451.5Q449 480 449 507Q449 539 437.5 567.0Q426 595 404.0 616.5Q382 638 351.0 650.5Q320 663 282 663H162V345ZM371 323 568 0H511L313 322Z" fill="#1a1a1a"/></g>
+        <polygon points="223.4,38 225.4,38 213.4,68 210.4,68" fill="#1a1a1a"/>
+        <polygon points="223.4,38 225.4,38 238.4,68 235.4,68" fill="#1a1a1a"/>
+        <g transform="translate(250.4,68.0) scale(0.040000,-0.040000)"><path d="M113 0V726H114L464 229L443 232L792 726H793V0H745V613L749 589L453 172H451L153 589L161 611V0Z" fill="#1a1a1a"/></g>
+        <g transform="translate(298.7,68.0) scale(0.040000,-0.040000)"><path d="M113 710H551V663H162V381H512V334H162V47H565V0H113Z" fill="#1a1a1a"/></g>
+      </svg>
+      <span class="nav-brand-text">Napa Wellness Retreat</span>
+    </a>
     <ul class="nav-links">
+      <li><a href="#philosophy">Philosophy</a></li>
+      <li><a href="#experiences">Experiences</a></li>
+      <li><a href="#retreats">Retreats</a></li>
       <li><a href="#sanctuary">The Sanctuary</a></li>
-      <li><a href="#experience">The Experience</a></li>
-      <li><a href="#wellness">Wellness</a></li>
       <li><a href="#gallery">Gallery</a></li>
-      <li><a href="#story">Our Story</a></li>
       <li><a href="#inquire">Inquire</a></li>
     </ul>
     <button class="nav-toggle" aria-label="Menu">
@@ -630,152 +510,207 @@
   </nav>
 
   <!-- ======== HERO ======== -->
-  <!-- Add background-image to .hero in CSS for the hero photo -->
   <section class="hero" id="hero">
-    <h1>Healing Above<br>the Clouds</h1>
-    <p class="subheadline">A private mountaintop wellness retreat curated entirely to you — set within a secluded redwood grove on Mount Veeder, Napa Valley</p>
-    <a href="#inquire" class="btn-primary">Inquire About Your Retreat</a>
+    <h1>The Art of<br>Restoration</h1>
+    <p class="subheadline">A private mountaintop wellness retreat on Mount Veeder, Napa Valley — where ancient redwoods, healing waters, and silence converge to restore body, mind, and spirit as one.</p>
+    <a href="#inquire" class="btn-primary">Begin Your Retreat</a>
   </section>
 
-  <!-- ======== THE PROMISE ======== -->
-  <section>
+  <!-- ======== PHILOSOPHY ======== -->
+  <section id="philosophy">
     <div class="section-inner centered">
+      <h4>Our Philosophy</h4>
       <div class="divider-centered"></div>
+      <h2>Wellness Beyond<br>Boundaries</h2>
       <p style="text-align:center; font-size:17px; max-width:680px; line-height:1.85;">
-        Every retreat here is curated entirely to you — your needs, your pace, your length of stay. Somatic healing, sound therapy, breathwork, yoga, meditation, and dozens of modalities of self-loving care and restoration — all woven into a personalized itinerary designed for however long you choose to stay. Hidden atop the peak of Mount Veeder, where an ancient seabed forest of redwoods has stood for millennia, this is where the noise stops and healing begins.
+        Napa Wellness Retreat spans many realms and disciplines — from connection with the ancient redwood forest to personalized, practitioner-led programming. Set at the summit of Mount Veeder, our wellness philosophy extends beyond the physical boundaries of the property. Longevity rests at the heart of our approach, serving body, mind, and spirit as one. Whether you come alone for a deeply personal one-on-one experience or bring a group of up to six for a shared wellness journey — every retreat is curated entirely to you.
       </p>
       <div class="divider-centered"></div>
     </div>
-  </section>
 
-  <!-- ======== EXPERIENCE CARDS ======== -->
-  <section style="padding-top:0;">
+    <!-- Three Pillars -->
     <div class="section-inner">
-      <div class="card-grid">
+      <div class="pillar-grid">
 
-        <div class="card">
-          <h3>Curated to You</h3>
-          <p>Your retreat is designed around your needs — somatic healing, sound therapy, breathwork, yoga, meditation, private chef, daily housekeeping. A personalized itinerary of self-loving care, for however long you choose to stay.</p>
-          <a href="#inquire" class="btn-ghost">Inquire to Learn More</a>
+        <div class="pillar">
+          <svg class="pillar-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="22" fill="none" stroke="#1F3A2E" stroke-width="1"/>
+            <path d="M24 8 L24 40 M16 16 Q24 24 16 32 M32 16 Q24 24 32 32" fill="none" stroke="#1F3A2E" stroke-width="1"/>
+          </svg>
+          <h3>Physical Restoration</h3>
+          <p>Enhancing vitality through somatic healing, hydrotherapy, movement, and deep bodywork — restoring the body to its natural rhythm atop the mountain.</p>
         </div>
 
-        <div class="card">
-          <h3>Heal</h3>
-          <p>Sound healing at sunset. Reiki in the redwoods. Breathwork above the clouds. Massage in the hot springs. Sauna detox and cold plunge. Dozens of modalities of restoration and wellness — all on-property, all private.</p>
-          <a href="#inquire" class="btn-ghost">Inquire to Learn More</a>
+        <div class="pillar">
+          <svg class="pillar-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="22" fill="none" stroke="#1F3A2E" stroke-width="1"/>
+            <circle cx="24" cy="24" r="8" fill="none" stroke="#1F3A2E" stroke-width="1"/>
+            <circle cx="24" cy="24" r="2" fill="#1F3A2E"/>
+          </svg>
+          <h3>Mental Equilibrium</h3>
+          <p>Finding balance within oneself — through breathwork, meditation, mindfulness, and the profound silence that only exists above the clouds on Mount Veeder.</p>
         </div>
 
-        <div class="card">
-          <h3>Gather</h3>
-          <p>Bring your people. The entire property becomes your private wellness sanctuary — custom programming curated for your group, your goals, and your timeline.</p>
-          <a href="#inquire" class="btn-ghost">Inquire to Learn More</a>
+        <div class="pillar">
+          <svg class="pillar-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="22" fill="none" stroke="#1F3A2E" stroke-width="1"/>
+            <path d="M24 10 L24 38 M18 14 L24 10 L30 14 M18 34 L24 38 L30 34" fill="none" stroke="#1F3A2E" stroke-width="1"/>
+          </svg>
+          <h3>Spiritual Illumination</h3>
+          <p>Exploring what brings meaning and purpose — through sound healing, energy work, ceremony, and the ancient forest that has been holding this space for millennia.</p>
         </div>
 
       </div>
     </div>
   </section>
 
-  <!-- ======== THE SETTING ======== -->
-  <section class="section-dark">
+  <!-- ======== PILLAR INTRO ======== -->
+  <section class="section-dark" style="padding: 80px 40px;">
     <div class="section-inner centered">
-      <h2>The Setting</h2>
-      <div class="divider-centered"></div>
+      <h4 style="color:var(--warm-gold); margin-bottom:12px;">Physical Restoration &nbsp;|&nbsp; Mental Equilibrium &nbsp;|&nbsp; Spiritual Illumination</h4>
       <p style="text-align:center; max-width:680px; font-size:17px; line-height:1.85;">
-        Mount Veeder rises above Napa Valley's fog line, where an ancient seabed once lay beneath a prehistoric ocean. The redwoods that took root in that primordial earth have stood for centuries — hidden atop the peak, unseen from the valley floor. A private waterfall trail winds through the forest. The mountain's healing springs feed the land. The stars are visible in ways the valley below forgot. This is where clarity lives.
+        Across the retreat, open doorways to renewal grounded in the soul of this mountain. Whether finding solace in the healing waters, seeking clarity through ancient forest meditation, or rebuilding the body through deep somatic work — every experience extends beyond the physical boundaries of the property and into lasting transformation.
       </p>
-      <a href="#sanctuary" class="btn-primary" style="margin-top:20px;">See the Property</a>
     </div>
   </section>
 
-  <!-- ======== THE SANCTUARY ======== -->
-  <section id="sanctuary">
+  <!-- ======== SPOTLIGHT EXPERIENCES ======== -->
+  <div id="experiences">
+
+    <!-- Spotlight 1: Physical — Somatic Healing -->
+    <div class="spotlight">
+      <img src="Photos/organized/outdoor-shower-rainhead-teak-ferns-01.jpg" alt="Mountain rainfall forest shower surrounded by ferns and redwoods" class="spotlight-image">
+      <div class="spotlight-text spotlight-bone">
+        <h4>Physical Restoration</h4>
+        <h3>The Mountain Rainfall<br>Forest Shower</h3>
+        <div class="divider"></div>
+        <p>Begin each day with warm water cascading through the ancient redwoods — a full-body awakening in the open air. Follow with the cold plunge in mountain spring healing waters. Rise and shine atop the peak of Mount Veeder the way the land has been waking things up for millennia.</p>
+        <a href="#inquire" class="btn-ghost" style="margin-top:12px;">Discover More</a>
+      </div>
+    </div>
+
+    <!-- Spotlight 2: Mental — Meditation -->
+    <div class="spotlight spotlight-reverse">
+      <img src="Photos/organized/garden-trail-meditation-cushions-redwood-01.jpg" alt="The redwood ashram — meditation among ancient trees" class="spotlight-image">
+      <div class="spotlight-text spotlight-dark">
+        <h4>Mental Equilibrium</h4>
+        <h3>Meditation Among<br>Ancient Redwoods</h3>
+        <div class="divider"></div>
+        <p>Since the forest took root in this ancient seabed, the mountain has been holding space for stillness. The redwood ashram is where daily meditation practice happens — guided or solo, morning or evening. The trees are the walls. The sky is the ceiling. The silence is the teaching.</p>
+        <a href="#inquire" class="btn-ghost" style="margin-top:12px;">Discover More</a>
+      </div>
+    </div>
+
+    <!-- Spotlight 3: Spiritual — Sound Healing -->
+    <div class="spotlight">
+      <img src="Photos/organized/deck-outdoor-twilight-firepit-sunset-01.jpg" alt="Sunset from the deck — sound healing at twilight" class="spotlight-image">
+      <div class="spotlight-text spotlight-redwood">
+        <h4>Spiritual Illumination</h4>
+        <h3>Sound Healing<br>at Sunset</h3>
+        <div class="divider"></div>
+        <p>As the sun drops below the ridgeline and the valley disappears into golden light, layers of sound and silence flow in waves — crystal singing bowls, gong bath, tuning forks. A heightened sense of inner awareness ensues, bringing mind and body together in balance above the clouds.</p>
+        <a href="#inquire" class="btn-ghost" style="margin-top:12px;">Discover More</a>
+      </div>
+    </div>
+
+    <!-- Spotlight 4: Physical — Hydrotherapy -->
+    <div class="spotlight spotlight-reverse">
+      <img src="Photos/organized/hot-tub-twilight-blue-sauna-red-01.jpg" alt="Private hot spring jacuzzi at twilight" class="spotlight-image">
+      <div class="spotlight-text spotlight-bone">
+        <h4>Physical Restoration</h4>
+        <h3>Hydrotherapy Under<br>Open Sky</h3>
+        <div class="divider"></div>
+        <p>Private hydrotherapy with valley and ridgeline views. Massage sessions available in the water — bodywork while you soak under the stars. The warmth of the springs, the cool of the mountain air, the sound of nothing. Deep infrared sauna followed by cold plunge completes the cycle.</p>
+        <a href="#inquire" class="btn-ghost" style="margin-top:12px;">Discover More</a>
+      </div>
+    </div>
+
+    <!-- Spotlight 5: Mental — Stargazing -->
+    <div class="spotlight">
+      <img src="Photos/organized/deck-outdoor-twilight-lounge-sunset-01.jpg" alt="Stargazing from the deck above the clouds" class="spotlight-image">
+      <div class="spotlight-text spotlight-dark">
+        <h4>Mental Equilibrium</h4>
+        <h3>The Milky Way<br>Is Visible Here</h3>
+        <div class="divider"></div>
+        <p>Minimal light pollution. Guided stargazing sessions on the deck with telescope and constellation tours. The sky is close. The world is far below. Some guests say this is what changes them most — remembering how small everything is, and how vast.</p>
+        <a href="#inquire" class="btn-ghost" style="margin-top:12px;">Discover More</a>
+      </div>
+    </div>
+
+    <!-- Spotlight 6: Spiritual — Forest Bathing -->
+    <div class="spotlight spotlight-reverse">
+      <img src="Photos/organized/aerial-property-redwoods-above-01.jpg" alt="Aerial view of the retreat nestled in ancient redwoods" class="spotlight-image">
+      <div class="spotlight-text spotlight-redwood">
+        <h4>Spiritual Illumination</h4>
+        <h3>Forest Bathing on<br>the Ancient Seabed</h3>
+        <div class="divider"></div>
+        <p>You are walking atop what was once a prehistoric seabed. The redwoods that rose from that primordial earth are hidden at the summit — centuries old and yours to walk among. Shinrin-yoku along the waterfall trail, where the mountain's healing springs still flow through the land. This is not a manicured garden. It is a living temple.</p>
+        <a href="#inquire" class="btn-ghost" style="margin-top:12px;">Discover More</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ======== SIGNATURE RETREATS ======== -->
+  <section id="retreats">
     <div class="section-inner">
-      <div class="centered" style="margin-bottom:60px;">
-        <h2>Your Private Sanctuary</h2>
+      <div class="centered" style="margin-bottom:16px;">
+        <h4>Wellness Retreats &amp; Immersions</h4>
         <div class="divider-centered"></div>
+        <h2>Curated Retreats</h2>
         <p class="subheadline" style="text-align:center;">
-          This isn't a hotel. It's not a spa. It's a fully private residence at the summit of Mount Veeder — yours for however long your retreat calls for. Every element is curated to you: your healing modalities, your daily practice, your rhythm. Wake above the clouds. Step into a morning rainfall forest shower fed by mountain spring waters. Walk trails that wind past waterfalls through trees that were old before the valley below was planted.
+          Embark on a journey of restoration with signature wellness programmes set within the ancient redwoods of Mount Veeder. Each retreat may be fully customized.
         </p>
       </div>
 
-      <!-- Ancient Forest -->
-      <div class="split" style="margin-bottom:60px;">
-        <!-- FILE: Photos/organized/aerial-property-redwoods-above-01.jpg -->
-        <img src="Photos/organized/aerial-property-redwoods-above-01.jpg" alt="Aerial view of the retreat nestled in ancient redwoods on Mount Veeder" style="width:100%; aspect-ratio:4/3; object-fit:cover;">
-        <div class="split-text">
-          <h4>The Ancient Forest</h4>
-          <h3>An Ancient Seabed,<br>Reborn as Redwoods</h3>
-          <div class="divider"></div>
-          <p>You are sitting atop what was once a prehistoric seabed. The ancient redwoods that rose from that earth are hidden at the summit — invisible from the valley floor, centuries old, and yours to walk among. This is not a manicured garden. It is a living, breathing forest that has been healing this land since before anyone arrived.</p>
+      <div class="retreat-grid">
+
+        <!-- Retreat 1 -->
+        <div class="retreat-card">
+          <img src="Photos/organized/sauna-exterior-cedar-garden-day-01.jpg" alt="Cedar sauna nestled in the garden" class="retreat-card-image">
+          <div class="retreat-card-body">
+            <h4>Physical Restoration</h4>
+            <h3>The Reset</h3>
+            <p>A focused immersion in physical restoration. Daily somatic bodywork, sauna detox and cold plunge therapy, mountain rainfall shower ritual, private yoga, and farm-to-table nourishment by your private chef. Designed for those seeking a powerful reset.</p>
+            <a href="#inquire" class="btn-ghost">Inquire</a>
+          </div>
         </div>
+
+        <!-- Retreat 2 -->
+        <div class="retreat-card">
+          <img src="Photos/organized/garden-trail-meditation-wide-01.jpg" alt="Meditation trail through the ancient redwoods" class="retreat-card-image">
+          <div class="retreat-card-body">
+            <h4>Body, Mind &amp; Spirit</h4>
+            <h3>Deep Stillness</h3>
+            <p>A journey through all three pillars — physical restoration, mental equilibrium, and spiritual illumination. Daily meditation at the redwood ashram, sound healing at sunset, breathwork, bodywork, forest bathing, and guided stargazing. The full expression of what this mountain offers.</p>
+            <a href="#inquire" class="btn-ghost">Inquire</a>
+          </div>
+        </div>
+
+        <!-- Retreat 3 -->
+        <div class="retreat-card">
+          <img src="Photos/organized/great-room-wide-fireplace-chandelier-01.jpg" alt="The great room — stone fireplace and soaring ceiling" class="retreat-card-image">
+          <div class="retreat-card-body">
+            <h4>Fully Bespoke</h4>
+            <h3>The Immersion</h3>
+            <p>A fully bespoke wellness immersion shaped entirely to you. Pre-arrival wellness consultation defines every detail — modalities, practitioners, daily rhythm, nourishment, and excursions. The property becomes your private sanctuary. Nothing is prescribed. Everything is possible.</p>
+            <a href="#inquire" class="btn-ghost">Inquire</a>
+          </div>
+        </div>
+
       </div>
 
-      <!-- Morning Ritual -->
-      <div class="split" style="margin-bottom:60px; direction:rtl;">
-        <!-- FILE: Photos/organized/outdoor-shower-rainhead-teak-ferns-01.jpg -->
-        <img src="Photos/organized/outdoor-shower-rainhead-teak-ferns-01.jpg" alt="Mountain rainfall forest shower surrounded by ferns and redwoods" style="width:100%; aspect-ratio:4/3; object-fit:cover; direction:ltr;">
-        <div class="split-text" style="direction:ltr;">
-          <h4>The Morning Ritual</h4>
-          <h3>Rise and Shine Atop<br>the Peak</h3>
-          <div class="divider"></div>
-          <p>Begin each day with the mountain rainfall forest shower — warm water cascading through the trees — followed by a cold plunge in the mountain springs healing waters. Rise and shine atop the peak of Mount Veeder the way the land has been waking things up for millennia.</p>
-        </div>
-      </div>
-
-      <!-- Redwood Ashram -->
-      <div class="split" style="margin-bottom:60px;">
-        <!-- FILE: Photos/organized/garden-trail-meditation-cushions-redwood-01.jpg -->
-        <img src="Photos/organized/garden-trail-meditation-cushions-redwood-01.jpg" alt="The redwood ashram — meditation cushions at the base of an ancient redwood" style="width:100%; aspect-ratio:4/3; object-fit:cover;">
-        <div class="split-text">
-          <h4>The Redwood Ashram</h4>
-          <h3>The Forest<br>Is the Temple</h3>
-          <div class="divider"></div>
-          <p>A meditation space set among the ancient redwoods. Daily meditation practice happens here — guided or solo, morning or evening. The trees are the walls. The sky is the ceiling. The silence is the teaching.</p>
-        </div>
-      </div>
-
-      <!-- Hot Spring Jacuzzi -->
-      <div class="split" style="margin-bottom:60px; direction:rtl;">
-        <!-- FILE: Photos/organized/hot-tub-twilight-blue-sauna-red-01.jpg -->
-        <img src="Photos/organized/hot-tub-twilight-blue-sauna-red-01.jpg" alt="Private hot spring jacuzzi at twilight with infrared sauna glowing" style="width:100%; aspect-ratio:4/3; object-fit:cover; direction:ltr;">
-        <div class="split-text" style="direction:ltr;">
-          <h4>The Hot Spring Jacuzzi</h4>
-          <h3>Hydrotherapy Under<br>Open Sky</h3>
-          <div class="divider"></div>
-          <p>Private hydrotherapy with valley and ridgeline views. Massage sessions available in the water — bodywork while you soak under the stars. The warmth of the springs, the cool of the mountain air, the sound of nothing.</p>
-        </div>
-      </div>
-
-      <!-- Sauna -->
-      <div class="split" style="margin-bottom:60px;">
-        <!-- FILE: Photos/organized/sauna-exterior-cedar-garden-day-01.jpg -->
-        <img src="Photos/organized/sauna-exterior-cedar-garden-day-01.jpg" alt="Cedar infrared sauna nestled in the garden" style="width:100%; aspect-ratio:4/3; object-fit:cover;">
-        <div class="split-text">
-          <h4>The Sauna</h4>
-          <h3>Detox and Renewal</h3>
-          <div class="divider"></div>
-          <p>Deep infrared heat followed by cold plunge. Sweat, purge, renew. Sauna detox sessions paired with mountain spring cold water for circulation, recovery, and deep cleansing. Surrounded by mountain air and ancient trees.</p>
-        </div>
-      </div>
-
-      <!-- Night Sky -->
-      <div class="split" style="direction:rtl;">
-        <!-- FILE: Photos/organized/deck-outdoor-twilight-lounge-sunset-01.jpg -->
-        <!-- NOTE: Replace with actual night sky / Milky Way photo when available -->
-        <img src="Photos/organized/deck-outdoor-twilight-lounge-sunset-01.jpg" alt="Stargazing from the deck — the Milky Way above Mount Veeder" style="width:100%; aspect-ratio:4/3; object-fit:cover; direction:ltr;">
-        <div class="split-text" style="direction:ltr;">
-          <h4>The Night Sky</h4>
-          <h3>The Milky Way<br>Is Visible Here</h3>
-          <div class="divider"></div>
-          <p>Minimal light pollution. Guided stargazing sessions on the deck with telescope and constellation tours. The sky is close. The world is far below. Some guests say this is what changes them most — remembering how small everything is, and how vast.</p>
-        </div>
+      <div class="centered" style="margin-top:48px;">
+        <p style="text-align:center; font-size:15px; color:var(--text-light); max-width:560px;">
+          Every retreat is personal. Duration, group programming, and executive wellness retreats are shaped through conversation. Inquire to begin.
+        </p>
       </div>
 
     </div>
   </section>
 
   <!-- ======== YOUR DAILY PRACTICE ======== -->
-  <section class="section-dark" id="experience">
+  <section class="section-dark">
     <div class="section-inner">
       <div class="centered" style="margin-bottom:60px;">
         <h2>Your Daily Practice</h2>
@@ -786,16 +721,15 @@
       </div>
 
       <p style="max-width:680px; margin:0 auto 48px; text-align:center; font-size:16px; color:rgba(245,243,239,0.75); line-height:1.8;">
-        Before you arrive, we design a personalized wellness practice for your retreat — a suggested daily rhythm of somatic healing, sound therapy, breathwork, training, yoga, meditation, and whatever modalities of self-loving care call to you. Your itinerary is curated to your needs and available for however long you stay. It's yours to follow, yours to reshape in the moment. The practice is a compass, not a clock.
+        Before you arrive, we design a personalized wellness practice — a suggested daily rhythm of somatic healing, sound therapy, breathwork, yoga, meditation, and whatever modalities call to you. Your itinerary is curated to your needs. It's yours to follow, yours to reshape in the moment. The practice is a compass, not a clock.
       </p>
 
-      <!-- Daily Flow -->
       <div style="max-width:720px; margin:0 auto;">
 
         <div class="flow-item">
           <div class="flow-label">Rise</div>
           <div class="flow-description">
-            <p>The mountain rainfall forest shower — warm water cascading through the ancient redwoods. Then the cold plunge: mountain springs healing waters that wake every cell in your body. Rise and shine atop the peak of Mount Veeder.</p>
+            <p>The mountain rainfall forest shower — warm water cascading through the ancient redwoods. Then the cold plunge: mountain springs healing waters that wake every cell in your body.</p>
           </div>
         </div>
 
@@ -816,14 +750,14 @@
         <div class="flow-item">
           <div class="flow-label">Heal</div>
           <div class="flow-description">
-            <p>Massage in the hot spring jacuzzi — bodywork while you soak with ridgeline views. Sound healing in the redwoods. Reiki. Breathwork. Yoga on the deck. Acupuncture. Or simply — nothing. A walk on the waterfall trail. A book. Stillness.</p>
+            <p>Massage in the hot spring jacuzzi. Sound healing in the redwoods. Reiki. Breathwork. Yoga on the deck. Acupuncture. Or simply — nothing. A walk on the waterfall trail. Stillness.</p>
           </div>
         </div>
 
         <div class="flow-item">
           <div class="flow-label">Detox</div>
           <div class="flow-description">
-            <p>Sauna session — deep infrared heat followed by cold plunge. Sweat, purge, renew. Herbal tea and rest. Forest bathing on the ancient seabed redwood trails.</p>
+            <p>Deep infrared sauna followed by cold plunge. Sweat, purge, renew. Herbal tea and rest. Forest bathing on the ancient seabed redwood trails.</p>
           </div>
         </div>
 
@@ -845,117 +779,82 @@
     </div>
   </section>
 
-  <!-- ======== WELLNESS MENU ======== -->
-  <section id="wellness">
+  <!-- ======== THE SANCTUARY ======== -->
+  <section id="sanctuary">
     <div class="section-inner">
       <div class="centered" style="margin-bottom:60px;">
-        <h2>The Wellness Menu</h2>
+        <h4>The Property</h4>
         <div class="divider-centered"></div>
+        <h2>Your Private Sanctuary</h2>
         <p class="subheadline" style="text-align:center;">
-          Every session is private. Every experience, on-property. Inquire to build your custom retreat.
+          This isn't a hotel. It's not a spa. It's a fully private residence at the summit of Mount Veeder — yours for however long your retreat calls for. Every element is curated to you.
         </p>
       </div>
 
-      <div class="menu-category">
-        <h3>Body</h3>
-        <div class="menu-items">
-          Somatic healing &amp; somatic experiencing<br>
-          Deep tissue massage<br>
-          Hot stone massage<br>
-          Lymphatic drainage<br>
-          Couples massage<br>
-          Prenatal massage<br>
-          Reflexology<br>
-          Hot spring jacuzzi bodywork<br>
-          Private yoga (vinyasa, restorative, yin)<br>
-          Sunrise deck yoga sessions<br>
-          Pilates<br>
-          Tai chi &amp; qigong<br>
-          Stretching &amp; mobility training<br>
-          Acupuncture &amp; cupping<br>
-          Sauna detox &amp; cold plunge therapy<br>
-          Mountain springs cold plunge ritual<br>
+      <div class="split" style="margin-bottom:60px;">
+        <img src="Photos/organized/bedroom-primary-loft-window-desk-01.jpg" alt="Wake above the clouds — the retreat bedroom" style="width:100%; aspect-ratio:4/3; object-fit:cover;">
+        <div class="split-text">
+          <h4>The Residence</h4>
+          <h3>Wake Above<br>the Clouds</h3>
+          <div class="divider"></div>
+          <p>A private mountaintop home set within a secluded redwood grove. Soaring A-frame ceilings, stone fireplace, floor-to-ceiling windows framing the forest. In-residence amenities — yoga mats, meditation cushions, essential oils, journals, a curated wellness library.</p>
         </div>
       </div>
 
-      <div class="menu-category">
-        <h3>Mind</h3>
-        <div class="menu-items">
-          Guided meditation<br>
-          Transcendental meditation<br>
-          Walking meditation<br>
-          Mindfulness coaching<br>
-          Holotropic breathwork<br>
-          Pranayama<br>
-          Wim Hof-inspired cold/breath protocols<br>
-          Life coaching &amp; clarity sessions<br>
-          Executive wellness coaching<br>
-          Digital detox programming<br>
-          Intention-setting practice<br>
-          Journaling &amp; reflection workshops<br>
+      <div class="split" style="margin-bottom:60px; direction:rtl;">
+        <img src="Photos/organized/kitchen-dining-twilight-chandelier-01.jpg" alt="Farm-to-table dining" style="width:100%; aspect-ratio:4/3; object-fit:cover; direction:ltr;">
+        <div class="split-text" style="direction:ltr;">
+          <h4>Nourishment</h4>
+          <h3>Farm-to-Table<br>Private Chef</h3>
+          <div class="divider"></div>
+          <p>Clean, seasonal cuisine sourced from Napa Valley's finest local farms. Plant-based, anti-inflammatory, Ayurvedic, or indulgent — your private chef designs every meal to your preferences. Cold-pressed juices, adaptogenic drinks, herbal tea service, and biodynamic wine tastings available.</p>
         </div>
       </div>
 
-      <div class="menu-category">
-        <h3>Spirit</h3>
-        <div class="menu-items">
-          Sound healing (crystal singing bowls, gong bath, tuning forks)<br>
-          Reiki energy healing<br>
-          Chakra balancing<br>
-          Crystal healing sessions<br>
-          Aromatherapy &amp; custom essential oil blending<br>
-          Astrology &amp; birth chart readings<br>
-          Human design consultations<br>
-          Opening &amp; closing ceremonies<br>
-          New moon / full moon rituals<br>
+      <div class="split">
+        <img src="Photos/organized/sauna-twilight-glowing-red-firepit-01.jpg" alt="Evening at the retreat" style="width:100%; aspect-ratio:4/3; object-fit:cover;">
+        <div class="split-text">
+          <h4>Full Concierge</h4>
+          <h3>Every Detail,<br>Considered</h3>
+          <div class="divider"></div>
+          <p>Pre-arrival wellness consultation. Airport and private car transfers. Wine country excursions. Restaurant reservations at Napa's finest. Professional photography. Floral arrangements. Special occasion coordination. Post-retreat integration support and a take-home wellness practice.</p>
+          <a href="#inquire" class="btn-ghost" style="margin-top:12px;">Begin Your Retreat</a>
         </div>
       </div>
 
-      <div class="menu-category">
-        <h3>Nourishment</h3>
-        <div class="menu-items">
-          Private chef — farm-to-table Napa Valley cuisine<br>
-          Plant-based &amp; anti-inflammatory meal programs<br>
-          Ayurvedic meal design<br>
-          Elimination &amp; cleanse protocols<br>
-          Cold-pressed juice &amp; smoothie preparation<br>
-          Herbal tea service &amp; custom blends<br>
-          Adaptogenic drinks<br>
-          Cooking workshops with local ingredients<br>
-          Wine &amp; wellness — biodynamic &amp; natural wine tastings<br>
-          Mindful drinking practices<br>
-          Vineyard meditation experiences<br>
+    </div>
+  </section>
+
+  <!-- ======== TURNKEY ARRIVAL ======== -->
+  <section class="section-dark">
+    <div class="section-inner">
+      <div class="split">
+        <div class="split-text">
+          <h4 style="color:var(--warm-gold);">Turnkey From Touchdown</h4>
+          <h3 style="color:var(--bone);">Just Arrive</h3>
+          <div class="divider"></div>
+          <p>From the moment your flight lands, everything is handled. Private car from SFO or OAK directly to the summit. The residence is prepared before you arrive — your wellness consultation has already shaped the itinerary, the chef has sourced your meals, the practitioners are scheduled, and the property is set to your preferences.</p>
+          <p>Groceries stocked. Linens turned. Essential oils diffusing. Music playing. The firepit lit. Your only job is to walk through the door.</p>
+          <p>Airport transfers, wine country excursions, restaurant reservations, in-residence amenities, floral arrangements, professional photography, special occasion coordination, and post-retreat integration support — every detail is considered so that nothing is left for you to arrange. This is not a rental. It is a fully produced wellness experience. You bring yourself. We handle everything else.</p>
         </div>
+        <img src="Photos/organized/garden-path-aframe-wide-day-01.jpg" alt="Pathway to the retreat through the redwood forest" style="width:100%; aspect-ratio:3/4; object-fit:cover;">
       </div>
+    </div>
+  </section>
 
-      <div class="menu-category">
-        <h3>Nature</h3>
-        <div class="menu-items">
-          Forest bathing (shinrin-yoku) on the waterfall trail<br>
-          Guided Mount Veeder hikes<br>
-          Waterfall trail meditation walks<br>
-          Stargazing with telescope &amp; constellation guide<br>
-          Wildlife &amp; plant identification walks<br>
-          Sunrise &amp; sunset deck rituals<br>
-          Mountain springs cold plunge ritual<br>
-          Outdoor hydrotherapy under the stars<br>
-        </div>
-      </div>
-
-      <div class="menu-category">
-        <h3>Creative</h3>
-        <div class="menu-items">
-          Guided journaling workshops<br>
-          Plein air painting with local artists<br>
-          Photography walks on Mount Veeder<br>
-          Art therapy &amp; expressive arts sessions<br>
-        </div>
-      </div>
-
-      <div class="centered" style="margin-top:40px;">
-        <a href="#inquire" class="btn-primary">Inquire About Availability</a>
-      </div>
-
+  <!-- ======== GROUP RETREATS ======== -->
+  <section class="section-redwood">
+    <div class="section-inner centered">
+      <h4 style="color:var(--warm-gold);">Group Wellness</h4>
+      <div class="divider-centered"></div>
+      <h2>Group Retreats</h2>
+      <p style="text-align:center; max-width:640px; font-size:16px; line-height:1.85; margin-bottom:24px;">
+        The entire property becomes your private wellness sanctuary — accommodating up to six guests comfortably. Executive resets, creative retreats, milestone celebrations, and restorative gatherings — each one built around the group's vision, each one with personalized daily practices for every guest.
+      </p>
+      <p style="text-align:center; max-width:640px; font-size:16px; line-height:1.85; margin-bottom:36px;">
+        We handle everything: programming, practitioner scheduling, private chef coordination, itinerary design, concierge services. You handle showing up.
+      </p>
+      <a href="#inquire" class="btn-primary" style="background:var(--bone); color:var(--redwood);">Inquire About Group Retreats</a>
     </div>
   </section>
 
@@ -967,35 +866,27 @@
         <div class="divider-centered"></div>
       </div>
 
-      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:8px;">
-        <!-- FILE: bedroom-primary-loft-window-desk-01.jpg -->
-        <img src="Photos/organized/bedroom-primary-loft-window-desk-01.jpg" alt="Wake above the clouds — the retreat bedroom at sunrise" style="aspect-ratio:1/1; object-fit:cover; width:100%;">
-        <!-- FILE: great-room-wide-fireplace-chandelier-01.jpg -->
-        <img src="Photos/organized/great-room-wide-fireplace-chandelier-01.jpg" alt="The great room — stone fireplace and soaring A-frame ceiling" style="aspect-ratio:1/1; object-fit:cover; width:100%;">
-        <!-- FILE: garden-trail-meditation-wide-01.jpg -->
-        <img src="Photos/organized/garden-trail-meditation-wide-01.jpg" alt="The ancient redwood ashram — meditation among centuries-old trees" style="aspect-ratio:1/1; object-fit:cover; width:100%;">
-        <!-- FILE: hot-tub-twilight-aframe-warm-01.jpg -->
-        <img src="Photos/organized/hot-tub-twilight-aframe-warm-01.jpg" alt="Hydrotherapy under the stars — the private hot spring jacuzzi" style="aspect-ratio:1/1; object-fit:cover; width:100%;">
-        <!-- FILE: garden-path-aframe-wide-day-01.jpg -->
-        <img src="Photos/organized/garden-path-aframe-wide-day-01.jpg" alt="Garden pathways through the ancient redwood forest" style="aspect-ratio:1/1; object-fit:cover; width:100%;">
-        <!-- FILE: kitchen-dining-twilight-chandelier-01.jpg -->
-        <img src="Photos/organized/kitchen-dining-twilight-chandelier-01.jpg" alt="Farm-to-table dining — the kitchen at twilight" style="aspect-ratio:1/1; object-fit:cover; width:100%;">
-        <!-- FILE: outdoor-shower-rainhead-teak-ferns-01.jpg -->
-        <img src="Photos/organized/outdoor-shower-rainhead-teak-ferns-01.jpg" alt="The mountain rainfall forest shower" style="aspect-ratio:1/1; object-fit:cover; width:100%;">
-        <!-- FILE: deck-outdoor-twilight-firepit-sunset-01.jpg -->
-        <img src="Photos/organized/deck-outdoor-twilight-firepit-sunset-01.jpg" alt="Sunset from the deck — stargazing begins here" style="aspect-ratio:1/1; object-fit:cover; width:100%;">
-        <!-- FILE: exterior-twilight-aframe-wide-01.jpg -->
-        <img src="Photos/organized/exterior-twilight-aframe-wide-01.jpg" alt="The retreat at twilight — glowing among the redwoods" style="aspect-ratio:1/1; object-fit:cover; width:100%;">
+      <div class="gallery-grid">
+        <img src="Photos/organized/exterior-twilight-aframe-wide-01.jpg" alt="The retreat at twilight — glowing among the redwoods">
+        <img src="Photos/organized/great-room-wide-fireplace-chandelier-01.jpg" alt="The great room — stone fireplace and soaring ceiling">
+        <img src="Photos/organized/garden-trail-meditation-wide-01.jpg" alt="The ancient redwood ashram">
+        <img src="Photos/organized/hot-tub-twilight-aframe-warm-01.jpg" alt="Hydrotherapy under the stars">
+        <img src="Photos/organized/garden-path-aframe-wide-day-01.jpg" alt="Garden pathways through the ancient redwood forest">
+        <img src="Photos/organized/kitchen-dining-twilight-chandelier-01.jpg" alt="Farm-to-table dining at twilight">
+        <img src="Photos/organized/outdoor-shower-rainhead-teak-ferns-01.jpg" alt="The mountain rainfall forest shower">
+        <img src="Photos/organized/deck-outdoor-twilight-firepit-sunset-01.jpg" alt="Sunset from the deck">
+        <img src="Photos/organized/sauna-exterior-cedar-garden-day-01.jpg" alt="Cedar infrared sauna in the garden">
       </div>
 
     </div>
   </section>
 
   <!-- ======== OUR STORY ======== -->
-  <section class="section-redwood" id="story">
+  <section class="section-dark" id="story">
     <div class="section-inner centered">
-      <h2>Why This Mountain</h2>
+      <h4 style="color:var(--warm-gold);">Our Story</h4>
       <div class="divider-centered"></div>
+      <h2>Why This Mountain</h2>
       <p style="text-align:center; max-width:640px; font-size:16px; line-height:1.85; margin-bottom:24px;">
         Millions of years ago, this peak was an ancient seabed — the floor of a prehistoric ocean. When the waters receded and the earth pushed upward, a forest of redwoods took root in that primordial soil. They've been standing here ever since, hidden atop the peak of Mount Veeder, invisible from the valley floor below.
       </p>
@@ -1005,9 +896,6 @@
       <p style="text-align:center; max-width:640px; font-size:16px; line-height:1.85; margin-bottom:24px;">
         We didn't build a wellness retreat. We recognized that this land already was one.
       </p>
-      <p style="text-align:center; max-width:640px; font-size:16px; line-height:1.85;">
-        Napa Wellness Retreat was created to share what this place offers — the altitude, the ancient forest, the healing waters, the silence, and the clarity that comes from being above everything. We partner with Napa Valley's most talented wellness practitioners to bring their work to this extraordinary setting.
-      </p>
       <div class="divider-centered"></div>
       <p style="text-align:center; max-width:640px; font-style:italic; font-size:15px; color:rgba(245,243,239,0.6);">
         This is not a resort. It's a private sanctuary on a mountaintop that has been healing what arrives at its summit since before anyone was here to notice.
@@ -1015,46 +903,17 @@
     </div>
   </section>
 
-  <!-- ======== CONCIERGE ======== -->
-  <section>
-    <div class="section-inner">
-      <div class="split">
-        <div class="split-text">
-          <h4>Full Concierge</h4>
-          <h3>Every Detail,<br>Considered</h3>
-          <div class="divider"></div>
-          <p>From the moment you inquire, we're your guide. Pre-arrival wellness consultation. Airport and private car transfers. In-residence amenities — yoga mats, meditation cushions, essential oils, journals, a curated wellness library.</p>
-          <p>Wine country excursions. Restaurant reservations at Napa's finest farm-to-table restaurants. Professional photography sessions on the property. Floral arrangements and room ambiance. Special occasion coordination. Post-retreat integration support and a take-home wellness practice.</p>
-          <a href="#inquire" class="btn-ghost">Begin Your Retreat</a>
-        </div>
-        <!-- FILE: Photos/organized/sauna-twilight-glowing-red-firepit-01.jpg -->
-        <img src="Photos/organized/sauna-twilight-glowing-red-firepit-01.jpg" alt="Evening at the retreat — sauna, firepit, and curated comfort" style="width:100%; aspect-ratio:3/4; object-fit:cover;">
-      </div>
-    </div>
-  </section>
-
-  <!-- ======== GROUP RETREATS ======== -->
-  <section class="section-dark">
-    <div class="section-inner centered">
-      <h2>Group Retreats</h2>
-      <div class="divider-centered"></div>
-      <p style="text-align:center; max-width:640px; font-size:16px; line-height:1.85; margin-bottom:24px;">
-        The entire property becomes your private wellness sanctuary. We've designed executive resets, creative retreats, milestone celebrations, and friend-group getaways — each one built around the group's vision, each one with personalized daily practices for every guest.
-      </p>
-      <p style="text-align:center; max-width:640px; font-size:16px; line-height:1.85; margin-bottom:36px;">
-        We handle everything: programming, practitioner scheduling, private chef coordination, itinerary design, concierge services. You handle showing up.
-      </p>
-      <a href="#inquire" class="btn-primary">Inquire About Group Retreats</a>
-    </div>
-  </section>
-
-  <!-- ======== INQUIRY FORM ======== -->
+  <!-- ======== WELLNESS CONCIERGE / INQUIRY ======== -->
   <section id="inquire" style="background:var(--white);">
     <div class="section-inner centered">
-      <h2>Begin Your Retreat</h2>
+      <h4>Wellness Concierge</h4>
       <div class="divider-centered"></div>
-      <p class="subheadline" style="text-align:center; margin-bottom:48px;">
-        Tell us what restoration looks like for you.
+      <h2>Begin Your Retreat</h2>
+      <p class="subheadline" style="text-align:center; margin-bottom:12px;">
+        No request is too great and no detail too small. Tell us what restoration looks like for you.
+      </p>
+      <p style="text-align:center; font-size:15px; color:var(--text-light); margin-bottom:48px; max-width:480px;">
+        <a href="mailto:hello@napawellnessretreat.com" style="color:var(--redwood); text-decoration:none; border-bottom:1px solid var(--redwood);">hello@napawellnessretreat.com</a>
       </p>
 
       <form class="inquiry-form" action="#" method="POST">
@@ -1079,6 +938,17 @@
           <input type="text" name="dates" placeholder="Dates or &quot;I'm flexible&quot;">
         </div>
         <div class="form-group">
+          <label>Retreat Interest</label>
+          <select name="retreat">
+            <option value="">Select a retreat or choose custom</option>
+            <option value="reset">The Reset</option>
+            <option value="stillness">Deep Stillness</option>
+            <option value="immersion">The Immersion</option>
+            <option value="group">Group Retreat</option>
+            <option value="custom">Fully Custom</option>
+          </select>
+        </div>
+        <div class="form-group">
           <label>What Does Your Ideal Retreat Look Like?</label>
           <textarea name="vision" placeholder="Tell us what you're looking for — there's no wrong answer."></textarea>
         </div>
@@ -1098,23 +968,36 @@
   <footer>
     <div class="footer-inner">
       <div>
+        <div class="footer-logo">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 346 96" height="22">
+            <polygon points="70.5,4 73.5,4 38,92 33,92" fill="#F5F3EF"/>
+            <polygon points="70.5,4 73.5,4 111,92 106,92" fill="#F5F3EF"/>
+            <circle cx="72.0" cy="86.0" r="3.8" fill="#F5F3EF"/>
+            <g transform="translate(138.0,68.0) scale(0.040000,-0.040000)"><path d="M113 710H511V663H162V370H471V324H162V0H113Z" fill="#F5F3EF"/></g>
+            <g transform="translate(173.1,68.0) scale(0.040000,-0.040000)"><path d="M275 710Q315 710 354.5 698.5Q394 687 426.5 662.5Q459 638 479.0 600.0Q499 562 499 509Q499 469 487.0 431.5Q475 394 448.0 364.0Q421 334 378.0 316.0Q335 298 272 298H162V0H113V710ZM269 345Q322 345 357.0 360.0Q392 375 412.0 399.0Q432 423 440.5 451.5Q449 480 449 507Q449 539 437.5 567.0Q426 595 404.0 616.5Q382 638 351.0 650.5Q320 663 282 663H162V345ZM371 323 568 0H511L313 322Z" fill="#F5F3EF"/></g>
+            <polygon points="223.4,38 225.4,38 213.4,68 210.4,68" fill="#F5F3EF"/>
+            <polygon points="223.4,38 225.4,38 238.4,68 235.4,68" fill="#F5F3EF"/>
+            <g transform="translate(250.4,68.0) scale(0.040000,-0.040000)"><path d="M113 0V726H114L464 229L443 232L792 726H793V0H745V613L749 589L453 172H451L153 589L161 611V0Z" fill="#F5F3EF"/></g>
+            <g transform="translate(298.7,68.0) scale(0.040000,-0.040000)"><path d="M113 710H551V663H162V381H512V334H162V47H565V0H113Z" fill="#F5F3EF"/></g>
+          </svg>
+        </div>
         <div class="footer-brand">Napa Wellness Retreat</div>
         <p>A private mountaintop sanctuary<br>on Mount Veeder, Napa Valley</p>
       </div>
       <div>
         <h4>Explore</h4>
         <ul class="footer-links">
+          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="#experiences">Experiences</a></li>
+          <li><a href="#retreats">Retreats</a></li>
           <li><a href="#sanctuary">The Sanctuary</a></li>
-          <li><a href="#experience">The Experience</a></li>
-          <li><a href="#wellness">Wellness Menu</a></li>
           <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#story">Our Story</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h4>Wellness Concierge</h4>
         <ul class="footer-links">
-          <li><a href="#inquire">Inquire About Your Retreat</a></li>
+          <li><a href="#inquire">Begin Your Retreat</a></li>
           <li><a href="mailto:hello@napawellnessretreat.com">hello@napawellnessretreat.com</a></li>
           <li>Mount Veeder, Napa Valley, CA</li>
         </ul>
